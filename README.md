@@ -1,17 +1,12 @@
-# test_task
+__Test Task App__
 
-A new Flutter project.
+A Test task that changes the background color every time you tap the screen.  
+The app remembers the last color you saw, so you can continue with it or start from the scratch the next time you open it.  
+  
+**Highlights**
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Tap anywhere to get a new color with animation.
+- The chosen color is stored with SharedPreferencesAsync.  
+- A welcome screen lets you continue with the last color or reset it.  
+- English and Polish strings are included via Flutter’s localization tool (gen-l10n).  
+- Provider is responsible for the state management.
