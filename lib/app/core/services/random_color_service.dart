@@ -9,10 +9,10 @@ class RandomColorService {
 
   Color getRandomColor() {
     return Color.fromARGB(
-      AppConstants.fullOpacity,
-      _random.nextInt(AppConstants.maxColorValue),
-      _random.nextInt(AppConstants.maxColorValue),
-      _random.nextInt(AppConstants.maxColorValue),
+      AppConstants.colorValues.fullOpacity,
+      _random.nextInt(AppConstants.colorValues.maxColorValue),
+      _random.nextInt(AppConstants.colorValues.maxColorValue),
+      _random.nextInt(AppConstants.colorValues.maxColorValue),
     );
   }
 }

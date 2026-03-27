@@ -1,8 +1,8 @@
-// ignore_for_file: public_member_api_docs
+// ignore_for_file: public_member_api_docs, avoid_non_null_assertion
 
 import 'package:flutter/material.dart';
-import 'package:test_task/app/core/constants/app_constants.dart';
 import 'package:test_task/app/presentation/screens/welcome_screen.dart';
+import 'package:test_task/l10n/app_localizations.dart';
 
 void main() {
   runApp(const MyApp());
@@ -12,10 +12,12 @@ void main() {
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
-   @override
+  @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: AppConstants.appTitle,
+      onGenerateTitle: (context) => AppLocalizations.of(context)!.appTitle,
+      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      supportedLocales: AppLocalizations.supportedLocales,
       theme: ThemeData(
         primarySwatch: Colors.blue,
       ),

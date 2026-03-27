@@ -1,0 +1,7 @@
+{
+  "appTitle": "Test Task App",
+  "helloText": "Hello there",
+  "tapToStartText": "Tap to start",
+  "continueButtonText": "Continue",
+  "restartButtonText": "Start from scratch"
+}

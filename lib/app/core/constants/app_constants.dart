@@ -1,35 +1,38 @@
+// ignore_for_file: no_magic_number
 import 'package:flutter/material.dart';
 
-// ignore: public_member_api_docs
 class AppConstants {
-  // ignore: public_member_api_docs
-  static const String appTitle = 'Test Task App';
+  static const _Prefs prefs = _Prefs();
+  static const _ColorValues colorValues = _ColorValues();
+  static const _UI ui = _UI();
+  static const _Animation animation = _Animation();
 
-  // ignore: public_member_api_docs
-  static const String helloText = 'Hello there';
-  // ignore: public_member_api_docs
-  static const String tapToStart = 'Tap to start';
+  const AppConstants._();
+}
 
-  // ignore: public_member_api_docs
-  static const String continueButtonText = 'Continue';
-  // ignore: public_member_api_docs
-  static const String restartButtonText = 'Start from the scratch';
+class _Prefs {
+  String get backgroundColorKey => 'background_color';
 
-  // ignore: public_member_api_docs
-  static const String prefsKey = 'background_color';
+  const _Prefs();
+}
 
-  // ignore: public_member_api_docs
-  static const int fullOpacity = 255;
-  // ignore: public_member_api_docs
-  static const int maxColorValue = 256;
+class _ColorValues {
+  int get fullOpacity => 255;
+  int get maxColorValue => 256;
+  
+  const _ColorValues();
+}
 
+class _UI {
+  double get fontSize => 18.0;
+  Color get defaultColor => Colors.white;
 
-  // ignore: public_member_api_docs
-  static const double fontSize = 18.0;
-  // ignore: public_member_api_docs
-  static const Color defaultColor = Colors.white;
-  // ignore: public_member_api_docs
-  static const Duration animationDuration = Duration(milliseconds: 300);
-  // ignore: public_member_api_docs
-  static const Curve animationCurve = Curves.easeInOut;
+  const _UI();
+}
+
+class _Animation {
+  Duration get duration => const Duration(milliseconds: 300);
+  Curve get curve => Curves.easeInOut;
+
+  const _Animation();
 }
